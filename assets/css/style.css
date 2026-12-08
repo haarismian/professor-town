@@ -2126,7 +2126,14 @@ small {
   color: var(--pt-ink);
 }
 
-.role-card h2 {
+.role-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.role-card h2,
+.role-card h3 {
   font-size: 1.75rem;
   margin: 0 0 0.35rem;
   color: var(--pt-oxford);
@@ -2180,8 +2187,12 @@ small {
 
 .careers-steps {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 1.25rem;
+}
+
+#open-roles {
+  scroll-margin-top: 5.5rem;
 }
 
 .careers-step {

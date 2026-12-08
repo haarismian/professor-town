@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Professor Town is hiring a part-time Junior Operations Analyst. Remote, about 10 hours a week, $20 to $25 per hour. See the open role and how we hire."
+      content="Work with Professor Town, a small remote team helping professionals and academics land college and university teaching roles. See open roles and how we hire."
     />
     <title>Careers | Professor Town</title>
     <link rel="canonical" href="https://professortown.com/careers/" />
@@ -15,14 +15,14 @@
     <meta property="og:title" content="Careers | Professor Town" />
     <meta
       property="og:description"
-      content="One open role: Junior Operations Analyst. Part-time, remote, about 10 hours a week."
+      content="Join a small remote team helping professionals and academics land teaching roles. See open roles and how we hire."
     />
     <meta
       property="og:image"
       content="https://professortown.com/assets/img/og-image.jpg"
     />
 
-    <script type="application/ld+json">
+    <script type="application/ld+json" id="careers-jsonld">
       {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
@@ -36,19 +36,12 @@
         },
         "mainEntity": {
           "@type": "ItemList",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "url": "https://professortown.com/careers/junior-operations-analyst/",
-              "name": "Junior Operations Analyst"
-            }
-          ]
+          "itemListElement": []
         }
       }
     </script>
 
-    <link rel="stylesheet" href="/assets/css/style.css?v=20261207" />
+    <link rel="stylesheet" href="/assets/css/style.css?v=20261208" />
     <link rel="icon" type="image/png" href="/assets/img/favicon.png" />
     <script>
       !(function (t, e) {
@@ -153,32 +146,67 @@
       <section class="hero">
         <div class="container">
           <p class="careers-kicker">Careers</p>
-          <h1>Keep the business on schedule.</h1>
+          <h1>Help experienced people get to the front of the classroom.</h1>
           <p class="careers-lead">
             Professor Town helps mid-career professionals and academics land
-            paid teaching roles at colleges and universities. We are hiring one
-            person to run client documents and the content calendar, so the
-            founder can stay with clients and in front of the camera.
+            paid teaching roles at colleges and universities. We're a small,
+            remote team, and the work you do here reaches clients directly.
           </p>
-          <a class="role-card" href="/careers/junior-operations-analyst/">
-            <p class="role-card-meta">Open role</p>
-            <h2>Junior Operations Analyst</h2>
-            <p class="role-card-meta">
-              Part-time · Remote · Toronto area a plus
-            </p>
-            <p class="role-card-pay">
-              $20 to $25 per hour · about 10 hours a week · starts January 2027
-            </p>
-            <p>
-              Run our AI workflows for first drafts of client documents, and
-              own the content and social calendars so posts go out on time.
-            </p>
-            <span class="role-card-go">View the role and apply</span>
-          </a>
+          <a class="btn btn-primary" href="#open-roles">See open roles</a>
+        </div>
+      </section>
+
+      <section class="section" id="open-roles">
+        <div class="container">
+          <h2>Open roles</h2>
+          <div id="role-list" class="role-list"></div>
+        </div>
+      </section>
+      <script src="/careers/roles.js"></script>
+      <script src="/assets/js/careers.js"></script>
+
+      <section class="section section-alt">
+        <div class="container" style="max-width: 40rem">
+          <h2>Why work here</h2>
+          <h3>Work directly with the founder</h3>
+          <p>No layers between you and the person making the decisions.</p>
+          <h3>See the whole business</h3>
+          <p>
+            Learn how an online coaching business runs end to end: content,
+            sales and client delivery.
+          </p>
+          <h3>Use AI in real work</h3>
+          <p>
+            Run AI workflows that produce real client deliverables, a skill in
+            growing demand.
+          </p>
+          <h3>Flexible and remote</h3>
+          <p>Mostly asynchronous hours that fit around school or another job.</p>
+          <h3>Career advice from the inside</h3>
+          <p>Get guidance from someone who sits on faculty hiring committees.</p>
         </div>
       </section>
 
       <section class="section">
+        <div class="container" style="max-width: 40rem">
+          <h2>How we work</h2>
+          <h3>Clients first</h3>
+          <p>
+            Every task connects to someone getting hired. That is how we decide
+            what matters.
+          </p>
+          <h3>Flag it early</h3>
+          <p>If something will be late, say so before anyone has to ask.</p>
+          <h3>Write it down</h3>
+          <p>
+            We work async by default: short written updates over long meetings.
+          </p>
+          <h3>Keep it confidential</h3>
+          <p>Client information stays private, always.</p>
+        </div>
+      </section>
+
+      <section class="section section-alt">
         <div class="container">
           <div class="careers-founder">
             <img
@@ -188,51 +216,20 @@
               height="1744"
             />
             <div>
-              <h2>Who you would work with</h2>
+              <h2>Meet the founder</h2>
               <p>
-                Haaris Mian is the founder. He is a university professor in
-                accounting and finance and has spent about 10 years on faculty
-                hiring committees. Professor Town coaches clients through
-                positioning, application documents, networking, interviews, and
-                their first semester in the classroom.
+                Haaris Mian founded Professor Town. He is a university professor
+                in accounting and finance and has spent about 10 years on
+                faculty hiring committees. Before academia, he worked as a
+                software engineer and as a management consultant at Deloitte.
               </p>
               <p>
-                You would report directly to Haaris and work closely with our
-                video editor. The team is small. The schedule is flexible and
-                mostly asynchronous, plus a 15-minute check-in on Mondays.
+                Professor Town coaches clients through positioning, application
+                documents, networking, interviews and their first semester in
+                the classroom.
               </p>
             </div>
           </div>
-        </div>
-      </section>
-
-      <section class="section section-alt">
-        <div class="container" style="max-width: 800px">
-          <h2>How the week runs</h2>
-          <p>
-            This is an operations job. The measure of it is whether the work
-            leaves on time without Haaris chasing it.
-          </p>
-          <ul class="careers-rules">
-            <li>
-              Every client document is delivered within 1 week of the client's
-              request.
-            </li>
-            <li>
-              Something goes out every day on LinkedIn, Instagram, and TikTok.
-            </li>
-            <li>A YouTube video goes live every week.</li>
-            <li>The content calendar is planned at least 2 weeks ahead.</li>
-            <li>
-              Monday is a 15-minute check-in. Friday is a short note: what is
-              done, what is late, and what is blocked.
-            </li>
-          </ul>
-          <p>
-            We will train you on Claude, Slack, Skool, GoHighLevel, Google
-            Workspace, and Canva. The part you bring is noticing when something
-            is slipping, and saying so before anyone asks.
-          </p>
         </div>
       </section>
 
@@ -242,32 +239,34 @@
           <div class="careers-steps">
             <article class="careers-step">
               <span class="careers-step-num">01</span>
-              <h3>Apply on the role page</h3>
-              <p>
-                The form takes about 10 minutes. Have a resume ready, as a PDF
-                or Word file, and a few short answers.
-              </p>
+              <h3>Apply on the role's page</h3>
+              <p>Each posting lists what to prepare.</p>
             </article>
             <article class="careers-step">
               <span class="careers-step-num">02</span>
-              <h3>We read them as they arrive</h3>
+              <h3>We read applications as they arrive</h3>
               <p>
-                Applications are reviewed on a rolling basis. We contact
-                shortlisted candidates. There is no fixed closing date.
+                Reviews are rolling, with no fixed closing date. We contact
+                shortlisted candidates.
               </p>
             </article>
             <article class="careers-step">
               <span class="careers-step-num">03</span>
-              <h3>A paid 4-week trial</h3>
+              <h3>A short call with Haaris</h3>
+              <p>Shortlisted candidates meet Haaris for a short video call.</p>
+            </article>
+            <article class="careers-step">
+              <span class="careers-step-num">04</span>
+              <h3>A paid trial</h3>
               <p>
-                The first 4 weeks are paid, for both sides. Pay for the role is
-                $20 to $25 per hour, based on experience.
+                Most roles start with a paid trial, so both sides can check the
+                fit.
               </p>
             </article>
           </div>
           <p class="careers-note" style="margin-top: 2rem">
-            Every open role is listed on this page. We will not ask you to pay
-            a fee, buy equipment, or send banking details in order to apply.
+            Every open role is listed on this page. We will never ask you to
+            pay a fee, buy equipment or send banking details to apply.
           </p>
           <p class="careers-note">
             Professor Town welcomes applicants of all backgrounds. Accommodations

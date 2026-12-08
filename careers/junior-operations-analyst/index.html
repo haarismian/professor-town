@@ -31,7 +31,7 @@
       content="https://professortown.com/assets/img/og-image.jpg"
     />
 
-    <script type="application/ld+json">
+    <script type="application/ld+json" id="job-posting">
       {
         "@context": "https://schema.org",
         "@type": "JobPosting",
@@ -97,7 +97,7 @@
       }
     </script>
 
-    <link rel="stylesheet" href="/assets/css/style.css?v=20261207" />
+    <link rel="stylesheet" href="/assets/css/style.css?v=20261208" />
     <link rel="icon" type="image/png" href="/assets/img/favicon.png" />
     <script>
       !(function (t, e) {
@@ -160,7 +160,7 @@
       });
     </script>
   </head>
-  <body class="job-page">
+  <body class="job-page" data-role="junior-operations-analyst">
     <a href="#main-content" class="skip-link">Skip to main content</a>
 
     <nav class="nav">
@@ -200,6 +200,10 @@
 
     <header class="job-header">
       <div class="container">
+        <p class="card" id="role-closed" hidden>
+          This role is now closed. See
+          <a href="/careers/">all open roles</a>.
+        </p>
         <p class="job-crumbs">
           <a href="/careers/">Careers</a> /
           <span>Junior Operations Analyst</span>
@@ -1032,6 +1036,8 @@
       </div>
     </footer>
 
+    <script src="/careers/roles.js"></script>
+    <script src="/assets/js/role-status.js"></script>
     <script src="/assets/js/main.js"></script>
     <script src="/assets/js/hiring-form.js"></script>
   </body>
