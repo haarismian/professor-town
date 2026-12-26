@@ -1,0 +1,5 @@
+# Old offer pages removed Dec 26, 2026
+/current-offers           /application-audit/  301
+/current-offers/*         /application-audit/  301
+/offers                   /application-audit/  301
+/offers/*                 /application-audit/  301
